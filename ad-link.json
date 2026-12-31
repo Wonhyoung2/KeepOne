@@ -1,5 +1,18 @@
 {
-  "title": "KeepOne 공식 안내",
-  "subtitle": "업데이트 및 사용법 보기",
-  "url": "https://blog.naver.com/powerlee13"
+  "enabled": true,
+  "interval_sec": 15,
+  "ads": [
+    {
+      "title": "KeepOne 공식 저장소",
+      "subtitle": "최신 버전 및 소스코드 보기",
+      "url": "https://blog.naver.com/powerlee13",
+      "image": "https://raw.githubusercontent.com/Wonhyoung2/KeepOne/main/admin.jpg"
+    },
+    {
+      "title": "업데이트 노트",
+      "subtitle": "초고속/빠른/정밀 모드 변경 내역",
+      "url": "https://github.com/Wonhyoung2/KeepOne/releases",
+      "image": "https://raw.githubusercontent.com/Wonhyoung2/KeepOne/main/admin.jpg"
+    }
+  ]
 }
